@@ -43,9 +43,6 @@ Open this project
 Build APK
 Apply video live wallpaper
 
-➡️ Next Page
-👉 [[Open Project in Android Studio]]
-
 📌 Notes
 Keep Android Studio updated
 Do not skip SDK installation
