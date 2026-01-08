@@ -44,12 +44,10 @@ Beginners learning Android wallpaper implementation
 
 Start from the first page and move step-by-step:
 
-👉 [[Download & Install Android Studio]]
-👉 [[Implement Project File (Video to APK Wallpaper)]]
-👉 [[Add or Replace Video File]]
-👉 [[Build APK & Apply Live Wallpaper]]
-👉 [[Required Permissions & Battery Optimization]]
-👉 [[Common Issues & Fixes]]
+👉 [[Step 1 ‐ Installation of Android Studio]]
+👉 [[Step 2 ‐ How to open project in Android Studio]]
+👉 [[Final but Important ‐ Implementation Page]]
+
 
 🛠️ Requirements
 
@@ -107,4 +105,4 @@ You are free to use, modify, and distribute it for personal or commercial use.
 🚀 Get Started Now
 
 New to this project?
-Start here 👉 [[Download & Install Android Studio]]
+Start here 👉 [[Step 1 ‐ Installation of Android Studio]]
